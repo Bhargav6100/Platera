@@ -1,0 +1,172 @@
+/* ===== Header ===== */
+
+.header {
+  width: min(900px, 92%);
+  margin: 3.2rem auto 2rem;
+  color: var(--text);
+}
+
+.header h1 {
+  margin: 0 0 0.6rem;
+  font-family: "Sora", sans-serif;
+  font-size: clamp(2rem, 3vw, 3rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+.header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.highlight {
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===== Layout ===== */
+
+.main {
+  width: min(1100px, 92%);
+  margin: 0 auto 3.5rem;
+}
+
+/* ===== Form Card ===== */
+
+.form {
+  max-width: 52rem;
+  padding: 1.6rem 1.5rem;
+
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 1.6rem;
+  box-shadow: var(--shadow);
+}
+
+/* ===== Labels ===== */
+
+.form label {
+  display: block;
+  margin-bottom: 0.45rem;
+
+  font-family: "Inter", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+
+  color: var(--muted);
+}
+
+/* ===== Inputs ===== */
+
+.form input,
+.form textarea {
+  width: 100%;
+  padding: 0.85rem 1rem;
+
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+
+  color: var(--text);
+  background: #ffffff;
+
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  border-radius: 1rem;
+
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.form textarea {
+  resize: vertical;
+  min-height: 12rem;
+}
+
+.form input::placeholder,
+.form textarea::placeholder {
+  color: rgba(71, 85, 105, 0.6);
+}
+
+/* ===== Focus ===== */
+
+.form input:focus,
+.form textarea:focus {
+  outline: none;
+  border-color: rgba(22, 163, 74, 0.45);
+  box-shadow: 0 0 0 5px var(--ring);
+}
+
+/* ===== Rows ===== */
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.row p {
+  margin: 0 0 1rem;
+}
+
+.form p {
+  margin: 0 0 1rem;
+}
+
+/* ===== Submit ===== */
+
+.actions {
+  margin-top: 0.75rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.actions button {
+  border: none;
+  padding: 0.9rem 1.4rem;
+  border-radius: 999px;
+
+  font-family: "Inter", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+
+  cursor: pointer;
+  color: #ffffff;
+
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  box-shadow: 0 16px 34px rgba(22, 163, 74, 0.22);
+
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.actions button:hover,
+.actions button:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 45px rgba(22, 163, 74, 0.30);
+}
+
+.actions button:disabled,
+.actions button:focus:disabled,
+.actions button:hover:disabled {
+  background: rgba(15, 23, 42, 0.20);
+  color: rgba(15, 23, 42, 0.50);
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+/* ===== Responsive ===== */
+
+@media (max-width: 900px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+
+  .form {
+    padding: 1.4rem 1.2rem;
+  }
+}
